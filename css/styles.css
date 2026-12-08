@@ -1359,3 +1359,7 @@ h1 em, h2 em { font-family: var(--serif); font-style: italic; font-weight: 400; 
     box-shadow: inset 0 1px 0 rgba(255,255,255,.95), inset 0 -1px 0 rgba(58,114,184,.08), 0 0 0 1px rgba(58,114,184,.07), 0 8px 20px -10px rgba(16,41,74,.28); }
   .rating-pill .stars { font-size: .74rem; letter-spacing: .03em; }
 }
+
+/* The bottom bar's old "filler" block (.mobile-bar::after, one screen tall) made every page scroll a full blank
+   screen past the footer on phones. Removed. The dark page background already covers the iPhone bounce at the bottom. */
+.mobile-bar::after { content: none; }
